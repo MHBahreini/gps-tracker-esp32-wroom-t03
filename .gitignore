@@ -1,0 +1,24 @@
+# Arduino IDE build artifacts
+*.hex
+*.elf
+*.bin
+*.map
+*.eep
+build/
+.build/
+
+# PlatformIO / VS Code (in case you ever switch)
+.pio/
+.vscode/
+
+# OS & Editor temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.bak
+*.swp
+*~
+
+# Logs & local notes
+*.log
